@@ -1,0 +1,1 @@
+MODManager release artifacts
